@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:gravity="center" android:background="#E6101419">
+    <TextView android:id="@+id/level" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="#39C6A3" android:textSize="32sp" android:text="--%"/>
+    <TextView android:id="@+id/detail" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="#F4F5F2" android:textSize="12sp" android:text="Tap to open"/>
+</LinearLayout>
